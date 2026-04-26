@@ -14,6 +14,26 @@ This mod should be compatible with most of the existing WeiDU mods
 The Mod : 
 It has been a while that I have among my BG2 installations this very ancient mod, using the obsolete IAP program and realized aeons ago in 2002. It has the advantage to provide interesting items, even particularly useful, to the point that I can't do without it, above all two rings that turn out to be quite frankly indispensable to successfully confront the creatures from beyond the grave. So, I rolled up my sleeves, reworked the mod in a more modern format, tra-ified in the process, and now you can take advantage of the marvelous items that Nathan will sell you. Moreover, I've recovered a weapon which wasn't listed in the original installation and I've expanded its presentation (The Hammer of Tyr).
 
+Components :
+------------
+
+(I)
+
+- IRStore Original : All items are available at the beginning of the game. (Waukeen Promenade)
+
+- IRStore Delayed : Some items will be available only after returning from the Underdark
+
+- IRStore Delayed" and "IRStore ToB : Some items will be available only after returning from the Underdark and Nathan will be available in ToB (Saradush and North Forest after Sardush fall)
+
+- IRStore ToB Only : All items are available only ToB (Saradush and North Forest after Sardush fall)
+
+- IRStore Original" and "IRStore ToB : All items are available at the beginning of the game (Waukeen Promenade) and in ToB (Saradush and North Forest after Sardush fall)
+
+(II)
+
+- Item Errata : Lydek's Sword will become Lydek's Staff and Iron Bow will become Iron Sling
+
+
 FAQ :
 Where can I find Nathan ?
  On the Waukeen Promenade, code AR0700 - x=2075 y=1220. He will not appear in ToB.

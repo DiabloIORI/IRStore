@@ -117,7 +117,7 @@ SAY NAME1 @131
 SAY NAME2 @131
 LPF ~GW_WRITE_EE_ITM_DESCRIPTIONS~ STR_VAR GW_desc_to_update = "@133" END
     OUTER_SET ability2strref = RESOLVE_STR_REF (@303)
-    APPEND ~tooltip.2da~ ~PEIRBOW2    -1    %ability2strref%~
+    APPEND ~tooltip.2da~ ~PEIRBOW2    -1    %ability2strref%       -1~
 
 COPY ~IRStore/Items/PEIRBRAC.ITM~ ~override~ // IRBRAC02 Defense Bracers AC 2
 SAY NAME1 @141
@@ -131,7 +131,7 @@ LPF ~GW_WRITE_EE_ITM_DESCRIPTIONS~ STR_VAR GW_desc_to_update = "@153" END
   WRITE_LONG 0x34 6600 // Store price
     OUTER_SET ability1strref = RESOLVE_STR_REF (@410)
     OUTER_SET ability2strref = RESOLVE_STR_REF (@411)
-    APPEND ~tooltip.2da~ ~PEIRDAGG    %ability1strref%    %ability2strref%~
+    APPEND ~tooltip.2da~ ~PEIRDAGG    %ability1strref%    %ability2strref%          -1~
 
 COPY ~IRStore/Items/PEIRTYR.ITM~ ~override~ // IRHAMTYR Hammer of Tyr +5
 SAY NAME1 @161
@@ -193,7 +193,7 @@ SAY NAME2 @241
 SAY UNIDENTIFIED_DESC #6650
 LPF ~GW_WRITE_EE_ITM_DESCRIPTIONS~ STR_VAR GW_desc_to_update = "@243" END
     OUTER_SET ability2strref = RESOLVE_STR_REF (@301)
-    APPEND ~tooltip.2da~ ~PEIRSLN2    -1    %ability2strref%~
+    APPEND ~tooltip.2da~ ~PEIRSLN2    -1    %ability2strref%       -1~
 
 ACTION_IF GAME_IS ~bg2ee eet~ BEGIN
 

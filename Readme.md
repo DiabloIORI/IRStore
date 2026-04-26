@@ -25,6 +25,25 @@ Where can I find Nathan ?
 
  - On the Waukeen Promenade, (code AR0700 - x=2075 y=1220)
 
+## Components :
+--------------
+
+### Component I
+
+- IRStore Original : All items are available at the beginning of the game. (Waukeen Promenade)
+
+- IRStore Delayed : Some items will be available only after returning from the Underdark
+
+- IRStore Delayed" and "IRStore ToB : Some items will be available only after returning from the Underdark and Nathan will be available in ToB (Saradush and North Forest after Sardush fall)
+
+- IRStore ToB Only : All items are available only ToB (Saradush and North Forest after Sardush fall)
+
+- IRStore Original" and "IRStore ToB : All items are available at the beginning of the game (Waukeen Promenade) and in ToB (Saradush and North Forest after Sardush fall)
+
+### Component II
+
+- Item Errata : Lydek's Sword will become Lydek's Staff and Iron Bow will become Iron Sling
+
 
 ## Install:
 -----------

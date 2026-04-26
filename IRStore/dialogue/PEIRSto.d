@@ -33,9 +33,10 @@ IF ~Global("JoIrfirst","GLOBAL",1) AreaCheck("AR5000")~ THEN BEGIN JoIrToB1
   IF ~~ THEN GOTO JoIr1
 END
 
-IF ~Global("JoIrfirst","GLOBAL",1) AreaCheck("AR6400")~ THEN BEGIN JoIrToB3
+IF ~AreaCheck("AR6400")~ THEN BEGIN JoIrToB3
   SAY @402
-  IF ~~ THEN GOTO JoIr1
+  IF ~!Global("JoIrfirst","GLOBAL",1)~ THEN GOTO JoIrToB4
+  IF ~Global("JoIrfirst","GLOBAL",1)~ THEN GOTO JoIr1
 END
 
 
