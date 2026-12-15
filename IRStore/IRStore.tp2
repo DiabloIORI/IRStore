@@ -67,6 +67,11 @@ LANGUAGE ~English~
          ~english~
          ~IRStore/lang/english/dialog.tra~
          ~IRStore/lang/english/setup.tra~
+LANGUAGE ~Simplified Chinese~
+         ~schinese~
+         ~IRStore/lang/schinese/dialog.tra~
+         ~IRStore/lang/schinese/setup.tra~
+
 LANGUAGE ~Francais (par Prof Errata)~
          ~french~
          ~IRStore/lang/french/dialog.tra~
